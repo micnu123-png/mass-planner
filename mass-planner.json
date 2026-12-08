@@ -1,0 +1,284 @@
+{
+  "title": "First Holy Communion Mass",
+  "date": "",
+  "notes": "Use the parish-approved programme and the celebrant's directions. Some elements depend on the day and local practice.",
+  "sections": [
+    {
+      "name": "INTRODUCTORY RITES",
+      "items": [
+        {
+          "name": "Entrance Procession",
+          "note": "First Communicants, ministers and celebrant enter",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Entrance Hymn",
+          "note": "Add the selected entrance hymn below",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Greeting and Sign of the Cross",
+          "note": "The Lord be with you / And with your spirit",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Introduction to the Mass",
+          "note": "If given by the celebrant",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Penitential Act",
+          "note": "I confess... / or another approved form",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Kyrie (Lord, Have Mercy)",
+          "note": "If not already included in the chosen Penitential Act",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Gloria",
+          "note": "When prescribed by the liturgical day",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Collect (Opening Prayer)",
+          "note": "The people respond: Amen",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "LITURGY OF THE WORD (ALL SIT)",
+      "items": [
+        {
+          "name": "First Reading",
+          "note": "Reader / Scripture reference",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Response: Thanks be to God",
+          "note": "After the reading",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Responsorial Psalm",
+          "note": "Psalm and response",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Second Reading",
+          "note": "If appointed; reader / Scripture reference",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Response: Thanks be to God",
+          "note": "After the second reading",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Gospel Acclamation (ALL STAND)",
+          "note": "Alleluia, except when another acclamation is prescribed",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Gospel Dialogue",
+          "note": "The Lord be with you / And with your spirit",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Gospel",
+          "note": "A reading from the Holy Gospel according to...",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Response: Glory to you, O Lord",
+          "note": "Before the Gospel",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Response: Praise to you, Lord Jesus Christ",
+          "note": "After the Gospel",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Homily",
+          "note": "The people sit",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Profession of Faith (Creed)",
+          "note": "When prescribed",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Prayer of the Faithful (Universal Prayer)",
+          "note": "Intentions and people's response",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "LITURGY OF THE EUCHARIST",
+      "items": [
+        {
+          "name": "Preparation of the Altar and Gifts",
+          "note": "Bread and wine are brought to the altar",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Offertory / Presentation of the Gifts Hymn",
+          "note": "Add offertory hymn below",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Prayer over the Offerings",
+          "note": "The people respond: Amen",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Preface Dialogue",
+          "note": "The Lord be with you; Lift up your hearts; Let us give thanks...",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Holy, Holy, Holy (Sanctus)",
+          "note": "All sing or say the acclamation",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Eucharistic Prayer",
+          "note": "Remain standing or kneel according to local practice",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Memorial Acclamation",
+          "note": "The approved acclamation chosen by the celebrant",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Great Amen",
+          "note": "At the conclusion of the Eucharistic Prayer",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "COMMUNION RITE",
+      "items": [
+        {
+          "name": "The Lord's Prayer (Our Father)",
+          "note": "All pray together",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Rite of Peace",
+          "note": "Sign of peace according to local practice",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Lamb of God (Agnus Dei)",
+          "note": "During the fraction of the bread",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Invitation to Communion",
+          "note": "Lord, I am not worthy...",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "First Holy Communion",
+          "note": "First Communicants receive Holy Communion",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Communion Hymn(s)",
+          "note": "Add one or more Communion hymns below",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Period of Sacred Silence / Thanksgiving",
+          "note": "As directed by the celebrant",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Prayer after Communion",
+          "note": "The people respond: Amen",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "CONCLUDING RITES",
+      "items": [
+        {
+          "name": "Announcements",
+          "note": "If there are announcements",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Final Blessing",
+          "note": "The people respond: Amen",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Dismissal",
+          "note": "Go forth, the Mass is ended / Thanks be to God",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Recessional Hymn",
+          "note": "Add the recessional hymn below",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Departure of First Communicants",
+          "note": "If arranged by the parish",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    }
+  ]
+}

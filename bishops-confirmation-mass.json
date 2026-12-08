@@ -1,0 +1,283 @@
+{
+  "title": "Bishop's Visit – Confirmation Mass",
+  "date": "",
+  "notes": "Custom template for a Mass with the celebration of Confirmation by the Bishop. Fill in the date, Bishop's name, parish, candidate details, ministers, readings and hymns. Confirm the final order and any local arrangements with the Bishop, diocesan office or parish celebrant.",
+  "sections": [
+    {
+      "name": "1. INTRODUCTORY RITES",
+      "items": [
+        {
+          "name": "Entrance Procession",
+          "note": "All stand. The Bishop and concelebrating priests enter with the liturgical ministers.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Entrance Hymn",
+          "note": "To be sung. Add the selected CH hymn under this activity.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Veneration of the Altar",
+          "note": "The Bishop and ministers reverence the altar.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Sign of the Cross and Greeting",
+          "note": "The Bishop begins the Mass.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Introductory Words",
+          "note": "The Bishop or another designated minister may introduce the celebration, according to the approved programme.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Penitential Act",
+          "note": "Use the form chosen by the celebrant.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Kyrie (Lord, Have Mercy)",
+          "note": "To be sung or recited, as directed.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Gloria",
+          "note": "Include when prescribed by the liturgical day; confirm with the celebrant.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Collect (Opening Prayer)",
+          "note": "All stand; the Bishop says the Collect. All respond: Amen.",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "2. LITURGY OF THE WORD",
+      "items": [
+        {
+          "name": "First Reading",
+          "note": "Reader: [Name]. At the end: The Word of the Lord. All: Thanks be to God.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Responsorial Psalm",
+          "note": "Psalm cantor: [Name]. The assembly sings the response.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Second Reading",
+          "note": "Include if appointed. Reader: [Name]. At the end: The Word of the Lord. All: Thanks be to God.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Gospel Acclamation",
+          "note": "All stand. The Alleluia or other prescribed acclamation is sung.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Proclamation of the Gospel",
+          "note": "Deacon or priest: [Name]. The Gospel is proclaimed.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Presentation of the Confirmation Candidates",
+          "note": "The candidates are presented to the Bishop according to the diocesan or parish arrangement. Confirm who presents them and whether names are called.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Homily",
+          "note": "The Bishop gives the homily.",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "3. RITE OF CONFIRMATION",
+      "items": [
+        {
+          "name": "Renewal of Baptismal Promises",
+          "note": "The Bishop questions the candidates. Candidates respond as directed. Sponsors and assembly participate only as directed.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Laying on of Hands",
+          "note": "The Bishop extends his hands over the candidates and prays the prescribed prayer. Observe the liturgical silence.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Anointing with Sacred Chrism",
+          "note": "Each candidate approaches with sponsor as directed. The Bishop anoints the forehead with Sacred Chrism and says the sacramental formula. Candidate responds: Amen. Bishop: Peace be with you. Candidate: And with your spirit.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Universal Prayer (Prayer of the Faithful)",
+          "note": "Petitions may include the newly confirmed, the Church, the Bishop, families, sponsors and the needs of the world. Reader: [Name].",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "4. LITURGY OF THE EUCHARIST",
+      "items": [
+        {
+          "name": "Preparation of the Gifts / Offertory Procession",
+          "note": "Gift bearers: [Names]. The gifts are brought to the altar.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Offertory Hymn",
+          "note": "To be sung. Add the selected CH hymn under this activity.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Prayer over the Offerings",
+          "note": "All stand. The Bishop says the prayer; all respond: Amen.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Preface Dialogue",
+          "note": "The Bishop begins the Eucharistic Prayer.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Holy, Holy, Holy",
+          "note": "To be sung.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Eucharistic Prayer",
+          "note": "The Bishop prays the Eucharistic Prayer. Observe the prescribed responses and posture.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Memorial Acclamation",
+          "note": "The assembly sings or recites the acclamation.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Great Amen",
+          "note": "The assembly gives the Great Amen.",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "5. COMMUNION RITE",
+      "items": [
+        {
+          "name": "The Lord's Prayer (Our Father)",
+          "note": "All pray together.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Sign of Peace",
+          "note": "As directed by the celebrant.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Lamb of God",
+          "note": "To be sung or recited.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Invitation to Communion",
+          "note": "The Bishop presents the consecrated host and invites the assembly to Communion.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Communion Procession",
+          "note": "Communion ministers and distribution arrangements: [Names / instructions].",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Communion Hymn(s)",
+          "note": "Add one or more selected CH hymns under this activity.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Sacred Silence / Thanksgiving",
+          "note": "A period of silence or a hymn of thanksgiving, as directed.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Prayer after Communion",
+          "note": "All stand. The Bishop says the prayer; all respond: Amen.",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    },
+    {
+      "name": "6. CONCLUDING RITES",
+      "items": [
+        {
+          "name": "Announcements",
+          "note": "Only if scheduled. Presenter: [Name].",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Final Blessing",
+          "note": "The Bishop gives the blessing. Follow the assembly's responses and signs.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Dismissal",
+          "note": "The deacon or Bishop dismisses the assembly.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Recessional Hymn",
+          "note": "To be sung as the Bishop and ministers leave.",
+          "done": false,
+          "hymns": []
+        },
+        {
+          "name": "Departure of the Newly Confirmed",
+          "note": "If arranged, the newly confirmed depart according to the parish programme.",
+          "done": false,
+          "hymns": []
+        }
+      ]
+    }
+  ]
+}
