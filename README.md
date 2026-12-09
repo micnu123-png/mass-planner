@@ -1,21 +1,46 @@
-# Mass Planner Hymn Library
+# Catholic Mass Planner
 
-## Use the Hymn Library
+## Mass Plans
 
-1. Open `mass-planner.html` in Chrome and select the **Hymn Library** tab.
-2. Use **Add Hymn** to add a custom hymn. A number, lyrics, and notes are optional; choose a category and enter a title.
-3. Use the search box for title, lyrics, notes, category, or number. Use **Filter by hymn number** to narrow by a number, and choose a sort order.
-4. Select **Edit** or **Delete** on a row to manage it. Deleting asks for confirmation. Mass activities that already use a hymn keep their saved title and number.
-5. Use **Export Hymn Library JSON** for a library-only backup. Import accepts a JSON object with a `hymns` array (the exported format); a custom in-app confirmation appears before replacing the library.
+Open `mass-planner.html` in Chrome. The Mass Plans home screen has **Create New** and **Open**.
 
-The **Mass Planner** tab retains the programme, activity editor, printing, and its separate plan JSON import/export. A library import never changes the Mass Plan.
+- **Create New** makes a blank plan with a required title and optional date, then opens it automatically.
+- **Open** lists plans saved in the current browser and reads public JSON plan files from the configured GitHub repository. Search by title or date.
+- Changes to the open plan are autosaved in this browser. The last open plan is restored after refresh. Returning home keeps the plan saved.
+- Repository plans are read-only in this app. Opening one creates a local copy; edits do not update GitHub.
 
-## Storage
+### Configure public GitHub reading
 
-The Mass Plan is stored in `localStorage` under `massPlannerData_v1`. The Hymn Library is stored independently under `massPlannerCatalogue_v1`. Both persist in the browser profile on that computer. Export backups regularly if you need to move data or protect it from browser storage clearing.
+Edit the `MASS_PLAN_REPOSITORY` object near the beginning of the script in `mass-planner.html`:
 
-The built-in CH catalogue contains all numbers CH 1–508. Existing records below CH 145, including their duplicate-number records, are retained; the complete number range is available. Catalogue entries are marked **Official CH catalogue** and user-created entries are marked **Custom hymn**.
+```js
+const MASS_PLAN_REPOSITORY = {
+  owner: "YOUR_GITHUB_OWNER",
+  repository: "YOUR_REPOSITORY",
+  folder: "mass-plans",
+  branch: "main"
+};
+```
 
-## Mass activity notes
+Set `owner` to the GitHub account or organization, `repository` to the repository name, `folder` to the directory holding individual `.json` plans, and `branch` to the branch containing that directory. The repository must be public for unauthenticated reading. Each JSON file should contain a Mass Plan object with `title`, optional `date` and `notes`, and `sections`; each section contains `items`, and activity items may contain `hymns` and `notes` arrays.
 
-Each Mass activity has separate **Add Hymn** and **Add Note** buttons. Notes have an optional title and required content, with edit, delete, and reorder controls. Notes are saved as typed note entries alongside typed hymn entries; existing hymn-only plans are migrated on load. Mass Plan JSON export/import includes notes, while the Hymn Library remains separate.
+This static offline app has no secure GitHub write service. Creating a new plan and editing any plan save locally only. It does not upload, import/export, or delete repository files, and it does not contain a GitHub token. Configure the public repository and folder to enable online reading; no repository settings can enable secure writes from this page alone.
+
+## Hymn Library
+
+Select **Hymn Library** to search, filter, sort, add, edit, or delete hymns. The built-in CH 1–508 records are marked as official catalogue entries; custom hymns are identified separately. Lyrics and notes are optional. A custom confirmation modal appears before deleting a hymn or replacing the library from JSON.
+
+Use **Export Hymn Library JSON** and **Import Hymn Library JSON** for a separate library backup. Library import validates the JSON and never changes Mass Plans. Existing Mass activity hymn selections retain their saved title and number if a library entry is later edited or deleted.
+
+## Mass activity items
+
+Activities can have any combination of hymns and standalone notes. Notes have optional titles and required content, and can be edited, deleted, and reordered independently. Existing hymn-only plans are normalized when loaded.
+
+## Local storage and offline use
+
+- Hymn Library: `localStorage` key `massPlannerCatalogue_v1`.
+- Mass Plan collection: `localStorage` key `massPlannerSavedPlans_v1`.
+- Currently open plan pointer: `localStorage` key `massPlannerActivePlanId_v1`.
+- A compatibility copy of the active plan remains at `massPlannerData_v1`.
+
+All locally saved plans, the Hymn Library, notes, and assigned hymns remain available offline in the same browser profile. **Open** can browse local plans offline. Public GitHub listing and retrieval require an internet connection. Clearing browser site data removes local copies, so keep separate Hymn Library JSON backups when needed.
